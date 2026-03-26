@@ -1,0 +1,1 @@
+bench --site yoursite install-app ai_integrationAI Integration
