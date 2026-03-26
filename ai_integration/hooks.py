@@ -1,5 +1,5 @@
 app_name = "ai_integration"
-app_title = "bench --site yoursite install-app ai_integrationAI Integration"
+app_title = "AI Integration"
 app_publisher = "Nasiruddin Ansari"
 app_description = "App for AI Integration"
 app_email = "nasiransari97177@gmail.com"
@@ -15,7 +15,7 @@ app_license = "mit"
 # 	{
 # 		"name": "ai_integration",
 # 		"logo": "/assets/ai_integration/logo.png",
-# 		"title": "bench --site yoursite install-app ai_integrationAI Integration",
+# 		"title": "AI Integration",
 # 		"route": "/ai_integration",
 # 		"has_permission": "ai_integration.api.permission.has_app_permission"
 # 	}
