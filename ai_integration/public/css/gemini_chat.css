@@ -1,0 +1,36 @@
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    height: 80vh;
+}
+
+.chat-box {
+    flex: 1;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 10px;
+    background: #f9f9f9;
+}
+
+.chat-input-area {
+    display: flex;
+    gap: 10px;
+}
+
+.msg {
+    padding: 8px 12px;
+    margin: 5px 0;
+    border-radius: 8px;
+    max-width: 70%;
+}
+
+.user-msg {
+    background: #d1e7dd;
+    align-self: flex-end;
+}
+
+.bot-msg {
+    background: #f8d7da;
+    align-self: flex-start;
+}

@@ -242,3 +242,5 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+app_include_js = "/assets/ai_integration/js/gemini_chat.js"
+app_include_css = "/assets/ai_integration/css/gemini_chat.css"

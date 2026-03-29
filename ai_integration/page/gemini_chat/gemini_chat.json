@@ -1,0 +1,9 @@
+{
+  "name": "gemini_chat",
+  "title": "Gemini Chat",
+  "route": "gemini-chat",
+  "type": "page",
+  "single_column": true,
+  "js": "gemini_chat.js",
+  "css": "gemini_chat.css"
+}
